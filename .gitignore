@@ -1,0 +1,12 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+phishguard_backup/
+.ipynb_checkpoints/
+lesson*.py
+check_line.py
+clean_dataset.py
+datasets/
